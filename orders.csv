@@ -1,0 +1,101 @@
+order_id,customer_id,order_date,status,total_amount,shipping_address,shipping_city,shipping_state,shipping_postal_code,shipping_country
+ORD0001,CUS0018,2025-08-27T16:29:03,pending,15.51,746 Long Skyway,Cervantesstad,MA,10036,France
+ORD0002,CUS0085,2025-03-03T21:08:03,processing,632.24,6013 Michael Corner Apt. 985,North Matthewmouth,HI,66759,United States Virgin Islands
+ORD0003,CUS0031,2025-01-05T09:40:03,processing,1093.05,3340 Evans Burg,Guzmanton,VI,41816,Congo
+ORD0004,CUS0016,2024-11-29T03:55:03,pending,518.94,39362 Lopez Estate,Chenview,OK,54987,Northern Mariana Islands
+ORD0005,CUS0054,2025-02-15T18:29:03,processing,1629.04,36348 Laura Valleys,Cooperside,CA,66811,Holy See (Vatican City State)
+ORD0006,CUS0027,2025-10-21T19:49:03,delivered,1453.92,145 Denise Spur Suite 974,South Jerry,SD,88086,Qatar
+ORD0007,CUS0038,2025-04-28T13:11:03,processing,625.92,98646 Nathaniel Valley,Owenside,MD,00714,Saint Pierre and Miquelon
+ORD0008,CUS0003,2025-08-02T01:23:03,shipped,1236.24,9365 Perez Mission,Campbellside,CO,89582,Suriname
+ORD0009,CUS0081,2025-11-07T09:05:03,pending,36.36,9838 Michael Brooks,Andreaton,VA,45911,Holy See (Vatican City State)
+ORD0010,CUS0018,2025-07-28T08:09:03,cancelled,852.0,928 Debra Parks,South Michellebury,IL,64642,Saint Martin
+ORD0011,CUS0020,2025-09-25T18:41:03,cancelled,417.28,543 Steven Ports,Andersonhaven,AK,77634,Niue
+ORD0012,CUS0020,2024-12-05T09:35:03,processing,1352.19,84529 Amanda Pike,Craigside,MT,42200,China
+ORD0013,CUS0082,2025-05-11T09:07:03,delivered,1287.4,03047 Davis Loop Apt. 285,Brauntown,OH,70104,Greenland
+ORD0014,CUS0064,2025-07-11T07:41:03,processing,1098.85,4169 Chambers Heights,Daltonland,DE,70514,Martinique
+ORD0015,CUS0080,2025-07-25T03:00:03,shipped,595.66,33690 Marshall Street Apt. 310,New Nicholasberg,CA,71844,United Arab Emirates
+ORD0016,CUS0041,2024-12-22T08:03:03,shipped,1122.44,60225 Crystal Meadows Apt. 167,South Laurenhaven,CT,10531,Croatia
+ORD0017,CUS0056,2025-10-27T15:46:03,pending,895.04,79275 Underwood Crossroad Suite 529,Vasquezview,GU,72498,United Kingdom
+ORD0018,CUS0082,2025-08-08T11:46:03,processing,369.36,25095 Erik Extension Suite 278,Annaburgh,NJ,03044,Tokelau
+ORD0019,CUS0073,2024-11-19T19:02:03,cancelled,1999.44,142 Crystal Isle Suite 932,Jimenezfort,MN,47785,Niger
+ORD0020,CUS0053,2025-03-20T16:34:03,delivered,415.27,84505 Joseph Fork Apt. 733,East Theresa,ID,25971,Egypt
+ORD0021,CUS0100,2025-06-02T22:00:03,shipped,233.01,40247 Diana Plaza,Johnsonfort,AZ,61433,Cayman Islands
+ORD0022,CUS0023,2025-09-16T15:58:03,shipped,1014.5,42895 Rodriguez Cove,Aaronview,NE,77010,Israel
+ORD0023,CUS0014,2025-01-16T12:45:03,shipped,202.9,27810 Anderson Spring,West Christophershire,NV,95382,Sweden
+ORD0024,CUS0011,2025-06-07T13:56:03,shipped,1084.05,032 Heather Islands,New Darius,OR,66504,Kyrgyz Republic
+ORD0025,CUS0018,2025-11-11T21:55:03,cancelled,34.68,103 Brian Mountains,South Ruthhaven,VI,17264,Estonia
+ORD0026,CUS0028,2025-01-12T11:57:03,cancelled,246.24,28761 Alvarado Freeway,Port David,OH,30242,Cambodia
+ORD0027,CUS0092,2025-02-22T01:19:03,cancelled,442.5,17228 Frank Path Apt. 432,Port Kristinview,KS,62995,Isle of Man
+ORD0028,CUS0033,2025-08-06T16:17:03,pending,152.12,57065 Simmons Plains,Ashleyton,SD,08937,Isle of Man
+ORD0029,CUS0060,2024-11-17T07:03:03,cancelled,232.18,5766 Foley Extension Suite 872,North Jennifertown,FL,74102,Bouvet Island (Bouvetoya)
+ORD0030,CUS0040,2024-12-21T09:57:03,shipped,824.16,8762 Sharon Motorway,Owensfurt,DE,15371,Maldives
+ORD0031,CUS0024,2025-02-24T22:36:03,delivered,675.92,306 Haas Meadow,Snowhaven,CO,91674,Grenada
+ORD0032,CUS0016,2025-06-23T06:59:03,cancelled,750.88,572 Christopher Courts Suite 191,Lisaberg,LA,91305,Gabon
+ORD0033,CUS0082,2024-12-19T11:23:03,processing,166.35,121 Wesley Turnpike,New Stephaniemouth,SD,40619,Syrian Arab Republic
+ORD0034,CUS0082,2025-06-08T08:30:03,delivered,62.45,3551 Hansen Park,Dalefort,WA,55822,New Caledonia
+ORD0035,CUS0097,2025-03-05T17:09:03,cancelled,665.4,40527 Jeffrey Shoals Suite 672,Port Amyland,NH,98697,Gabon
+ORD0036,CUS0017,2025-06-09T03:20:03,shipped,607.71,3467 Rivera Loaf Suite 872,South Logan,MD,70597,Bulgaria
+ORD0037,CUS0008,2024-12-02T17:00:03,pending,2325.7,2518 Bell Cliffs,Kurtfurt,MO,64425,Estonia
+ORD0038,CUS0046,2025-06-10T05:06:03,shipped,1978.16,390 Lorraine Stream Apt. 915,Port Marytown,VT,37984,Uzbekistan
+ORD0039,CUS0072,2024-11-28T05:28:03,processing,810.28,18645 Moore Grove,Ravenshire,NJ,50170,British Virgin Islands
+ORD0040,CUS0086,2025-08-03T14:14:03,pending,607.71,965 Carter Fork Apt. 316,East Richardstad,MH,21795,Papua New Guinea
+ORD0041,CUS0035,2025-07-06T12:03:03,shipped,405.8,267 Jake Mission Suite 460,Lopeztown,MO,17689,Montenegro
+ORD0042,CUS0054,2025-09-04T12:18:03,shipped,479.41,074 Griffin Lock Apt. 807,West Theresa,SD,69960,Benin
+ORD0043,CUS0039,2024-12-26T02:22:03,pending,1264.48,4873 Solis Extensions Suite 797,North Paul,NH,65973,United States Virgin Islands
+ORD0044,CUS0099,2024-12-16T20:29:03,processing,173.4,1116 Lopez Tunnel Apt. 645,New Katie,AL,28261,Ireland
+ORD0045,CUS0062,2025-05-10T22:54:03,delivered,524.54,15371 Hicks Crest,Daviesmouth,NJ,31857,Botswana
+ORD0046,CUS0087,2025-05-27T19:41:03,pending,1160.9,331 Julie Spur,Christopherbury,GU,58258,Yemen
+ORD0047,CUS0087,2025-06-17T23:22:03,shipped,1608.45,8980 Kelly Row,New Seanbury,NY,49942,South Georgia and the South Sandwich Islands
+ORD0048,CUS0024,2025-05-13T21:53:03,pending,1245.3,0046 Diaz Ford,South Johnberg,PW,06449,Guinea
+ORD0049,CUS0066,2025-04-26T10:04:03,processing,1821.75,6482 Austin Mall,Brandonmouth,FM,36117,Heard Island and McDonald Islands
+ORD0050,CUS0088,2025-10-21T00:01:03,cancelled,824.13,955 Jeffrey Ways Apt. 428,Michealfort,MH,95946,Brunei Darussalam
+ORD0051,CUS0100,2025-05-05T15:09:03,delivered,831.75,01374 Sara Cliffs Suite 471,Port Cristian,KY,02371,Yemen
+ORD0052,CUS0064,2025-02-25T06:14:03,shipped,548.6,317 Christopher Lodge,Lake Patrick,GU,57029,Marshall Islands
+ORD0053,CUS0031,2025-02-20T13:07:03,cancelled,834.56,9130 Mason Mountains Apt. 118,Patriciachester,SD,07765,Bouvet Island (Bouvetoya)
+ORD0054,CUS0006,2025-09-19T05:32:03,shipped,2253.65,28312 Garcia Via,New Thomashaven,MO,22514,Lithuania
+ORD0055,CUS0043,2025-03-18T21:12:03,delivered,329.16,70359 Steven Island Suite 876,South Dylan,NM,89193,Philippines
+ORD0056,CUS0093,2024-12-04T08:46:03,processing,658.3,1221 Martinez Unions,Smallfurt,SD,22485,United Arab Emirates
+ORD0057,CUS0052,2025-07-05T06:51:03,delivered,49.65,81877 Patrick Trace,Heathermouth,MA,36328,Cyprus
+ORD0058,CUS0012,2025-04-24T19:12:03,cancelled,526.23,56582 Morris Course,North Claire,IN,86891,Switzerland
+ORD0059,CUS0064,2025-04-14T04:21:03,processing,1942.0,90273 Foster Rest,Kimview,TX,02008,Japan
+ORD0060,CUS0098,2025-02-03T20:07:03,shipped,20.68,881 Castaneda Prairie,Hallberg,OR,07726,Christmas Island
+ORD0061,CUS0052,2025-08-04T22:59:03,pending,1580.6,0294 Ryan Locks,East Leslie,DE,75884,Macao
+ORD0062,CUS0052,2024-11-28T07:02:03,processing,438.88,95579 Brian Overpass,New Jonathanview,ND,42325,Togo
+ORD0063,CUS0080,2025-05-02T23:05:03,pending,562.18,488 Bailey Walk,Josephshire,MN,46842,Colombia
+ORD0064,CUS0070,2025-02-08T09:26:03,shipped,837.33,63545 Kristin Prairie,Davisland,GU,62376,Kiribati
+ORD0065,CUS0006,2025-08-15T17:25:03,processing,2397.05,74473 Werner Valley Apt. 561,Lake Amberview,AL,88789,Mozambique
+ORD0066,CUS0069,2025-06-12T01:59:03,cancelled,948.36,00549 Luna Hollow Suite 410,Nathanieltown,FL,21683,Yemen
+ORD0067,CUS0036,2025-02-19T09:48:03,delivered,965.07,6467 Christopher Junctions Suite 151,North Antonio,NV,16719,Bulgaria
+ORD0068,CUS0078,2024-12-03T15:53:03,shipped,615.6,155 Jessica Points Suite 632,Robertfort,AR,77985,Morocco
+ORD0069,CUS0017,2025-04-07T07:15:03,processing,499.05,753 Amy Glen,Lake Makayla,MT,83369,Bhutan
+ORD0070,CUS0064,2024-11-29T14:11:03,cancelled,492.48,294 Sanders Stravenue,Hollandfurt,MD,76676,British Virgin Islands
+ORD0071,CUS0010,2025-05-17T10:57:03,processing,948.36,896 Anderson Mills Suite 223,Kellyland,TX,16868,Macao
+ORD0072,CUS0098,2025-09-08T01:11:03,pending,117.4,54026 Boyer Junctions Suite 376,Caseyberg,IL,68560,Marshall Islands
+ORD0073,CUS0030,2024-12-17T23:03:03,cancelled,33.2,33366 Tina Circles,Garciaton,AL,64488,China
+ORD0074,CUS0010,2024-11-19T08:32:03,pending,95.78,243 Raymond Parkways Suite 026,Martinfurt,WI,52389,Tuvalu
+ORD0075,CUS0015,2025-01-13T02:33:03,pending,473.71,03435 Welch Track,East Edward,OH,84890,Somalia
+ORD0076,CUS0072,2025-08-20T09:41:03,delivered,669.7,41388 Hoffman Ford,Brownport,WV,08116,El Salvador
+ORD0077,CUS0057,2025-08-12T22:40:03,delivered,42.37,47625 Christopher Cliff,Thompsonland,ID,70000,Martinique
+ORD0078,CUS0032,2025-02-20T20:45:03,pending,1027.38,6180 Craig Forge Suite 135,Port Jose,NC,40599,Monaco
+ORD0079,CUS0028,2025-05-13T00:49:03,pending,562.18,834 Herman Row,Lopezport,MN,51429,Mauritania
+ORD0080,CUS0056,2024-12-18T09:50:03,cancelled,246.24,7519 Santos Burgs Suite 026,East Jennifer,OK,42627,Cyprus
+ORD0081,CUS0095,2025-06-06T00:52:03,cancelled,538.28,930 Ashley Mills,Lake Danny,NH,44527,Bangladesh
+ORD0082,CUS0036,2025-05-08T09:13:03,cancelled,543.72,8937 Michael Views Suite 857,Lake Calebtown,FM,63107,Mali
+ORD0083,CUS0051,2025-06-28T23:00:03,pending,2075.5,99044 Smith Points,Sabrinaport,KS,89858,Norfolk Island
+ORD0084,CUS0013,2025-08-17T18:54:03,delivered,1098.84,803 Cheryl Island Suite 632,Port Sherri,NY,53499,Japan
+ORD0085,CUS0085,2024-11-26T01:44:03,cancelled,1165.05,497 Smith Flats Apt. 399,Villarrealville,AS,71910,Suriname
+ORD0086,CUS0055,2025-08-20T18:59:03,pending,608.48,22088 Matthew Road,North Jessica,NJ,30860,Romania
+ORD0087,CUS0095,2025-03-05T17:15:03,cancelled,213.44,9546 Lisa Divide,Elijahmouth,CT,33175,Norfolk Island
+ORD0088,CUS0070,2025-01-02T11:13:03,shipped,412.08,69944 Colleen Prairie,Deanchester,IN,86438,Taiwan
+ORD0089,CUS0024,2025-06-13T14:24:03,shipped,1014.56,518 Allison Trail,Mathisview,VT,79365,Christmas Island
+ORD0090,CUS0010,2025-09-10T18:28:03,shipped,973.14,245 Angela Pike Apt. 988,West Randy,SD,03961,Singapore
+ORD0091,CUS0062,2025-10-02T15:15:03,delivered,681.6,43357 Kyle Passage Suite 713,Williamston,MA,43971,Chad
+ORD0092,CUS0098,2024-12-29T10:47:03,pending,562.18,585 Roman Mall,Grossshire,MT,87703,Ecuador
+ORD0093,CUS0060,2025-01-21T13:52:03,pending,124.9,9628 Wilson Inlet Suite 686,Stevensside,RI,44805,Slovakia (Slovak Republic)
+ORD0094,CUS0047,2025-04-13T03:14:03,pending,456.77,68823 Miller Extensions,Padillaville,NV,20034,Central African Republic
+ORD0095,CUS0062,2025-02-14T13:15:03,delivered,82.06,370 Williams Via Suite 297,South James,PW,85427,Ghana
+ORD0096,CUS0011,2025-01-27T14:51:03,processing,407.26,26608 Edwards Spurs,Joshuaport,VI,84705,Kyrgyz Republic
+ORD0097,CUS0063,2025-04-21T20:47:03,processing,2325.7,235 Maxwell Valley Suite 919,West Daniel,GA,41620,Suriname
+ORD0098,CUS0062,2025-09-17T10:30:03,shipped,486.57,957 Robert Points Suite 964,West Jennifershire,FM,36402,Bulgaria
+ORD0099,CUS0027,2025-04-07T07:41:03,delivered,364.35,24890 Robert Walk,West Thomasmouth,AZ,85305,Antarctica (the territory South of 60 deg S)
+ORD0100,CUS0009,2025-04-23T11:29:03,cancelled,537.25,62941 Duarte Ways Apt. 120,Caitlinhaven,AL,65586,Portugal

@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,email,phone,address,city,state,postal_code,country,created_at
+CUS0001,Thomas,Evans,millerjames@example.net,7697441434,6838 Schmidt Dale Apt. 369,Laceyton,IL,45878,Georgia,2024-02-03T10:55:18
+CUS0002,Olivia,Lawrence,kbishop@example.com,001-559-421-8202x715,32984 Foster Burgs Suite 923,North Johnberg,SC,40268,Benin,2024-01-12T12:38:12
+CUS0003,Sarah,Odonnell,olittle@example.org,(554)821-6752x18447,8568 Bush Walk Suite 132,North Charlesmouth,TX,96108,Isle of Man,2024-02-26T09:22:40
+CUS0004,Joshua,Moore,christopher80@example.net,001-993-824-3358,815 Nathaniel Plaza,Robertsonville,AZ,84321,Monaco,2025-10-26T19:06:49
+CUS0005,Amanda,Castaneda,ijohnson@example.com,001-599-777-4974,29848 Scott Camp,Theresaburgh,NV,58007,Taiwan,2023-11-21T02:17:45
+CUS0006,Christina,Richards,davidgonzalez@example.net,+1-835-329-4377x443,282 Morrison Centers Apt. 133,New Jennifer,OH,41529,Mozambique,2025-04-14T06:56:34
+CUS0007,Michael,Robinson,mburton@example.net,001-703-442-0820x412,956 Burns Island,Williamshaven,IL,85832,Namibia,2024-11-10T03:12:41
+CUS0008,Martha,Mccoy,austinwarner@example.net,357.937.4998x187,95671 Kylie Isle,Bethville,KY,54470,Morocco,2025-10-07T16:47:59
+CUS0009,Nicole,Roberson,smithmadison@example.org,987-427-0234x049,00655 Powers Manors Apt. 948,Chavezside,WI,51474,Faroe Islands,2024-02-16T20:45:28
+CUS0010,James,Garcia,knightkaren@example.com,+1-410-536-4495,5614 John Mills,Smithstad,NC,39681,French Southern Territories,2024-10-22T04:18:00
+CUS0011,Susan,Freeman,hollandian@example.net,877.486.9247x946,9029 Michael Mountain Apt. 014,Lake Amyshire,TN,05944,Indonesia,2024-01-01T10:14:19
+CUS0012,Brett,Santana,craigjessica@example.org,001-768-293-9818x97374,24184 Corey Greens,South Laurafort,OR,16509,Morocco,2023-12-06T09:26:29
+CUS0013,Sandra,Mccoy,mharrison@example.org,001-807-368-5916x8910,616 William Streets,Kelseystad,VI,60997,Ireland,2024-11-15T08:08:01
+CUS0014,Gregory,Walker,andremurray@example.net,(555)443-8612x329,33244 Crystal Ways,Fitzgeraldchester,DC,66638,Ethiopia,2024-05-16T08:23:40
+CUS0015,Daniel,Sanchez,connorwilson@example.org,(646)931-2111,045 Amber Rapids,North Danielborough,NY,20268,Saint Helena,2025-10-22T17:55:57
+CUS0016,David,Steele,shane77@example.net,001-796-337-4950x29790,2428 Stephanie Glens Suite 118,East Jeffreystad,HI,51400,Greece,2024-07-30T06:16:14
+CUS0017,Rebecca,Newman,christopher56@example.org,743-953-8823,05610 Bass Junctions Apt. 984,East Samanthashire,AL,22543,British Virgin Islands,2024-03-19T19:52:34
+CUS0018,Sheila,Jefferson,wardnancy@example.com,716-601-2210x786,50434 Denise Garden,Jacquelinetown,PA,60663,Burkina Faso,2024-11-01T06:57:30
+CUS0019,Jacob,Bennett,wrightamanda@example.com,(887)622-5922,19445 Martin Land Apt. 737,South Nathan,CO,30925,North Macedonia,2023-11-29T12:34:45
+CUS0020,Sara,Armstrong,mendozachristina@example.net,(580)869-1585x00277,96681 Duffy Mountains Suite 092,Rodriguezside,MD,84511,Brazil,2024-11-18T19:21:46
+CUS0021,Monica,Villa,ramirezstacy@example.net,222.309.1210x33080,376 Larry Square Suite 636,South Lacey,WV,60786,United States Minor Outlying Islands,2024-02-17T15:55:57
+CUS0022,Kathryn,Carter,sheenaliu@example.org,(400)670-3016x9833,619 Adam Station,South Janet,KS,40921,Benin,2025-01-15T19:34:40
+CUS0023,Jennifer,Smith,fletchererik@example.net,001-218-464-2571x505,65909 Denise Forks,Port Brianport,ID,54314,Cote d'Ivoire,2024-03-20T20:32:21
+CUS0024,Tanya,Navarro,webergreg@example.net,(936)772-5462,544 Jose Mission Suite 733,Wendyside,MN,48348,Macao,2024-02-05T03:26:12
+CUS0025,Nicole,Wolfe,ipierce@example.org,391.921.8737,9928 Emily Run,North Bryan,OH,23814,Taiwan,2024-01-12T05:50:13
+CUS0026,Laura,Ramirez,kellydebbie@example.com,(618)306-0969x79249,51105 French Bypass,Lake Duane,IL,79469,Namibia,2024-01-05T22:17:26
+CUS0027,Tammy,Cross,krista89@example.com,(774)394-0438,890 Turner Key Apt. 742,North Lisaton,NJ,12041,French Polynesia,2025-11-04T01:12:24
+CUS0028,Susan,Ellis,jhartman@example.org,620.418.2530x385,33189 Miller Corners Suite 801,Sandersmouth,DC,65935,Azerbaijan,2023-12-18T17:36:41
+CUS0029,Nancy,Miller,bullockisabel@example.com,+1-261-475-7677,4408 Sergio Pass,Port Amyside,MN,77561,Liberia,2025-10-22T00:38:10
+CUS0030,Tamara,Elliott,allenmichael@example.com,+1-661-525-8759x81736,3131 Dillon Port,East Nicholasport,NE,22730,Hungary,2025-10-05T09:27:08
+CUS0031,Stephen,Reyes,ngarcia@example.net,+1-947-649-1090x999,690 Hall Loaf Apt. 512,Brandonfort,ME,33047,Niger,2024-06-13T09:19:07
+CUS0032,Michele,Patel,valerieruiz@example.com,212-917-9799x1829,660 Gonzalez Harbor Suite 048,South Philip,PR,01460,Turks and Caicos Islands,2025-05-26T12:26:48
+CUS0033,Karen,Buchanan,taylorelizabeth@example.net,472.590.9105x877,4853 David Common Suite 159,Harrisfurt,VA,43133,French Southern Territories,2023-12-07T02:48:39
+CUS0034,Latoya,Ross,christophergreen@example.net,500.984.2064x9229,145 David Lock,Joelshire,PW,01740,South Georgia and the South Sandwich Islands,2024-10-03T17:11:01
+CUS0035,Bill,Boone,lindsey90@example.com,561.408.5680x7335,8787 Emily Vista,Ortizstad,NC,50252,Nauru,2025-05-09T09:07:22
+CUS0036,Peter,Flores,andersonjeffrey@example.com,697.475.8229,4893 Mary Points,Erinport,IN,55278,Macao,2025-01-25T04:35:27
+CUS0037,Lynn,Patton,michaeladams@example.org,001-234-970-8349,872 Chase Mountain,Wolftown,NV,11403,Swaziland,2024-09-04T21:50:58
+CUS0038,Jonathan,Valentine,aaron77@example.org,551.216.7596x77130,4826 Karen Wall,Bakerberg,PR,11979,French Southern Territories,2024-04-26T13:30:02
+CUS0039,Judy,Smith,ortegarichard@example.net,(531)271-0534x49341,3097 Stewart Lights Suite 567,West Mikayla,WA,25572,Hong Kong,2025-08-29T17:05:25
+CUS0040,Amy,Johnson,christopher56@example.net,568-324-0504x743,0411 Eric Hills Apt. 917,South Julie,NC,67093,British Virgin Islands,2024-01-18T08:28:48
+CUS0041,Brittany,Munoz,wisebrandon@example.net,(466)614-2443,49700 Jason Estate Apt. 226,Rodriguezborough,TX,68330,Dominica,2024-02-09T08:52:23
+CUS0042,Rachel,Morse,levi91@example.org,338.584.1502x86169,835 Alicia Rapids,North Dawnhaven,HI,68909,Holy See (Vatican City State),2024-02-18T18:33:00
+CUS0043,Amanda,Wright,heatherfernandez@example.org,836.601.0481,669 Amanda View Apt. 253,Port Alyssaport,TX,87551,British Indian Ocean Territory (Chagos Archipelago),2024-06-16T07:35:56
+CUS0044,Sheri,Maldonado,hugheskristen@example.net,+1-405-475-8739x352,2963 Ryan Bridge,East Benjaminstad,KY,70682,Oman,2024-11-25T02:12:48
+CUS0045,James,Gilbert,jking@example.net,816.261.5741,3079 Hull Squares Suite 873,East Williamfurt,PW,40138,Guadeloupe,2024-04-14T00:29:07
+CUS0046,Raven,Jones,carlos82@example.net,+1-462-659-2801x886,94551 Anthony Lodge,Jamieton,AZ,52334,Moldova,2024-10-30T06:15:10
+CUS0047,Casey,Reyes,iwalters@example.com,(379)959-0857x39524,2620 Luis Track Suite 294,Markborough,NE,98583,Mongolia,2025-05-30T21:10:28
+CUS0048,Joseph,Reed,powersjeffrey@example.net,(275)588-8494,17487 Jason Square Apt. 353,Gregoryburgh,VI,50483,Reunion,2025-04-18T10:33:24
+CUS0049,Richard,Hester,bsmith@example.net,001-553-288-1580x50681,739 Salas Grove Apt. 529,Lake Julia,WV,23363,Congo,2025-03-20T06:08:28
+CUS0050,Michelle,James,munozolivia@example.org,(209)776-8847,5079 Mack Hills,South Joseph,MH,32475,Rwanda,2024-12-15T20:50:37
+CUS0051,Charles,Bradshaw,dgood@example.org,707-472-7973,7354 Amy Rue Apt. 825,Port Laura,TN,81715,Montenegro,2025-05-04T02:05:45
+CUS0052,Shelby,Pope,theresa32@example.net,+1-513-888-0176x3010,13228 Lance Overpass Suite 082,New Robert,FM,02634,Thailand,2025-10-06T23:18:14
+CUS0053,Kyle,Miller,samanthapham@example.com,403.576.5383x149,144 Jeffrey Hills,West Elijahburgh,WA,11920,Saint Helena,2024-02-27T09:55:36
+CUS0054,Chelsea,Williams,olivialopez@example.net,909.749.9179x8531,5804 Roberts Shoal,New Derrickbury,NJ,09098,Venezuela,2025-07-14T23:55:58
+CUS0055,Tina,Hansen,ggray@example.net,279-592-0668,617 Harris Brook,East Julie,GA,32546,Dominica,2024-05-02T17:53:39
+CUS0056,Cameron,Brown,timothywilliams@example.org,(527)610-7972,3033 Tyler Squares,West Jeffrey,PW,75625,Chad,2025-08-23T12:21:49
+CUS0057,Kristin,Reyes,gblack@example.com,001-340-368-3698x077,09982 Joseph Villages,Melodybury,PA,46322,Taiwan,2024-05-14T17:40:02
+CUS0058,Virginia,Moss,brittany48@example.net,001-484-500-5710x543,76416 Boyer Harbors,Campbellstad,VT,38561,Belarus,2025-02-11T15:03:42
+CUS0059,Jessica,Martinez,richard16@example.com,+1-341-915-6836,125 Hodge Dale,West Christopherport,KS,84193,French Southern Territories,2024-02-02T06:38:35
+CUS0060,Jonathan,Andersen,franciscoallison@example.com,230-362-4555,4440 Ferrell Run Suite 471,Stephenborough,ME,45872,Ethiopia,2024-02-19T12:11:36
+CUS0061,Darrell,Tanner,usalinas@example.com,+1-931-917-4606,099 Mays Flats Apt. 292,East Matthew,RI,71337,Lithuania,2025-08-02T20:56:47
+CUS0062,Nancy,Booker,williamssandra@example.com,+1-814-921-1894x62039,392 Edward Estate Suite 517,West Seanberg,HI,08125,Benin,2024-11-30T00:54:05
+CUS0063,Linda,Ray,conwayheather@example.net,+1-248-881-9427x508,6902 Phillips Ports Suite 774,South Aaronton,VT,23571,Argentina,2025-11-07T04:23:02
+CUS0064,Heather,Perry,crystalbuck@example.com,(821)274-3604x381,79170 Burke Cove Suite 309,South Joseph,KY,22918,Sweden,2025-06-09T11:03:13
+CUS0065,April,Leblanc,christopherortega@example.net,485.813.6985,435 Potts Valleys,Bradleyberg,WA,29835,Mexico,2025-03-18T16:29:13
+CUS0066,Amy,Kelley,alopez@example.com,628-444-8263,861 Smith Mountains,South Shawnville,NH,36558,Norway,2024-05-26T20:38:57
+CUS0067,Amy,Peters,cameronpatricia@example.com,+1-500-319-9689,4981 Harold Trafficway,Gardnerville,LA,90481,Hong Kong,2025-05-28T08:06:32
+CUS0068,Peter,Riley,jamesmcdaniel@example.com,365-387-1118,71752 Lance Inlet Apt. 046,East Steve,PR,13660,Guyana,2025-04-16T18:50:11
+CUS0069,Julie,Robles,ybarber@example.com,622-235-6468,2797 Michael Pine Apt. 226,Port Howardfort,NV,73608,Bouvet Island (Bouvetoya),2025-07-22T10:12:31
+CUS0070,Olivia,Garcia,marconicholson@example.com,9714128998,8426 Marsh Dam Apt. 695,Port Theresa,OK,29016,Malawi,2024-07-22T03:20:03
+CUS0071,John,Chambers,karensmith@example.org,001-678-721-8268,03740 Dougherty Islands Suite 829,Port Angieview,RI,28943,Cyprus,2025-11-02T09:56:56
+CUS0072,Mitchell,Romero,nicholas68@example.net,563-882-7629,287 Peter Landing,Port Linda,OK,89916,Syrian Arab Republic,2025-08-19T15:05:36
+CUS0073,Jonathan,Young,perryfields@example.com,+1-662-646-2683x6418,91722 Lynn Prairie,Bruceton,OK,95729,Palau,2025-05-05T01:07:16
+CUS0074,Karen,Peterson,owatkins@example.org,001-501-811-3887x95503,1059 Becker Circles Suite 914,New Douglas,WI,61584,Rwanda,2024-03-08T00:56:13
+CUS0075,Travis,Whitaker,linraymond@example.com,001-449-592-2259,6268 Randy Trail,East Emily,MT,34259,Benin,2024-06-18T08:06:56
+CUS0076,Toni,Wolf,sara92@example.org,(644)685-4654,8501 Webb Meadows,Andradefort,WA,52634,Norway,2024-04-16T10:01:35
+CUS0077,Tyler,Watts,amanda77@example.net,824-270-1760,58005 Mary Mills,Keithside,VI,90748,Saint Martin,2024-09-04T11:53:02
+CUS0078,Diana,Byrd,andersonrebecca@example.net,+1-319-358-8922x04206,5939 Fields Mission,North Brianberg,NV,30375,Korea,2024-12-01T20:44:43
+CUS0079,Adam,Beck,hmunoz@example.com,(670)808-0931,459 Susan Creek,Adrianland,MA,77412,United Kingdom,2025-06-03T01:52:30
+CUS0080,Scott,Weber,lisaodonnell@example.net,001-418-424-8463x2763,9226 Mitchell Well,North Benjaminberg,GU,09912,Trinidad and Tobago,2024-12-24T14:44:25
+CUS0081,Anthony,Adkins,kendra65@example.org,597-368-8086,524 Margaret Islands Suite 943,Port Craighaven,MI,97437,Ethiopia,2025-04-06T12:32:53
+CUS0082,Donald,Wilson,fordkathy@example.org,(862)378-0275,004 Bailey Squares Suite 778,East Anna,VI,63096,Spain,2024-11-24T23:30:03
+CUS0083,Bobby,Bryant,jennifer53@example.org,661.917.1791,8341 Samuel Burg Apt. 554,East Ashley,AR,55910,Spain,2024-03-07T02:48:26
+CUS0084,Heidi,Collins,stevenpeters@example.net,931-730-3827x62084,372 Audrey Circles Suite 715,Ryanside,GA,71386,Pakistan,2024-05-09T15:18:39
+CUS0085,John,Morris,powellkathryn@example.net,579-566-8666x34274,8330 Melinda Mission Apt. 312,Gilltown,TX,98351,Singapore,2024-04-16T05:16:23
+CUS0086,Kathy,Graham,melissacook@example.com,(784)903-2873,9789 Wood Ports Apt. 217,South Lori,NH,80546,Algeria,2025-08-05T16:49:46
+CUS0087,Stephanie,Obrien,millsjulia@example.net,(306)503-1848x3973,094 Watts Passage Suite 079,Gardnerstad,NY,77296,Georgia,2025-03-08T22:25:44
+CUS0088,Judith,Gordon,nwhite@example.net,296-454-3626,64652 Martin Forges Apt. 903,West Christophershire,AS,46685,Grenada,2025-04-22T07:00:31
+CUS0089,Donald,Hunter,bstewart@example.com,+1-466-975-4402x3779,2638 Mark Manors,Melvinberg,MN,69046,Swaziland,2024-10-16T14:48:24
+CUS0090,Amy,Sosa,tristangarcia@example.com,446.784.4931x281,17035 Lowe Ford,Lake Brendanberg,MT,70854,Nauru,2024-11-21T17:51:09
+CUS0091,Joseph,Johnson,bailey41@example.net,001-845-962-4706x46562,17202 Richardson Landing Apt. 178,Beckfurt,AL,07033,Korea,2025-11-10T08:36:25
+CUS0092,Stephanie,Williams,robertnovak@example.net,420-512-5415x081,54992 Nielsen Dale Suite 672,Lake Mark,MI,76929,Canada,2024-06-17T00:37:45
+CUS0093,Levi,Hale,briana33@example.org,+1-395-485-5089,1629 Sims Points Apt. 265,East Theresa,WA,74843,Saint Helena,2025-03-05T04:39:06
+CUS0094,Daniel,Butler,onealmatthew@example.net,850-300-2165,640 Marvin Walks Suite 096,Orozcomouth,FL,71673,American Samoa,2024-03-28T20:26:01
+CUS0095,Raymond,Ross,bryan08@example.net,001-389-739-0394x5251,8925 Gibbs Crossroad Suite 812,New Michael,MT,82742,Peru,2025-08-17T13:27:25
+CUS0096,Stanley,Allen,codygreen@example.org,(444)882-9395x9871,25385 Williams Course Apt. 402,Wongmouth,VT,49998,Bangladesh,2025-10-06T23:24:13
+CUS0097,Brian,Parker,danielherrera@example.com,001-541-854-7746,338 Moore Brook,Lake Kathleenville,LA,32912,Armenia,2024-08-20T03:30:08
+CUS0098,Christopher,Jordan,denisegordon@example.org,+1-381-907-1234x83578,7191 Dustin Springs,Lake Rebecca,NE,17824,Isle of Man,2024-03-11T19:50:05
+CUS0099,Sandra,Parks,anthony77@example.com,(398)780-0223,2257 Sanders Island,Rodriguezstad,CA,64958,Svalbard & Jan Mayen Islands,2025-11-09T07:00:58
+CUS0100,David,Miller,samanthaadams@example.org,937-632-2885,0536 Andrew Tunnel,South Jeffrey,OK,23782,Taiwan,2024-01-23T19:13:28
